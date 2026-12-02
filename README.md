@@ -1,51 +1,50 @@
-# Hi, I'm Moibon 👋
+# 👋 Hi, I'm Moibon
 
-I'm a software developer with a strong focus on **Python and backend engineering**. I enjoy building practical software, working with APIs and databases, automating repetitive tasks, and figuring out how things work under the hood.
+**Python Developer · Backend Engineering · AI/ML Explorer**
 
-Most of my development experience comes from building actual applications, including web and mobile platforms, backend services, integrations, and data-driven systems.
+I build software, mostly with Python. I enjoy backend development, designing APIs, working with databases, and solving practical engineering problems.
 
-### A little about me
+Some of my larger projects are in private repositories, so the public projects here are only part of what I've worked on.
 
-- **Python is my primary language.** It's where I'm most comfortable and where I spend most of my development time.
-- **Backend development:** I work with Django, Node.js, PostgreSQL, Supabase, and other technologies to build application backends and APIs.
-- **Full-stack development:** I've also worked with Next.js, React, and React Native when building complete applications.
-- **AI/ML Explorer:** I'm interested in machine learning and enjoy exploring the field through coursework, experimentation, and small projects. I've worked with traditional ML approaches, including decision trees and XGBoost, as well as neural networks using TensorFlow. Still learning, still experimenting.
-- **Linux & automation:** I enjoy working with Linux, writing shell scripts, and building small utilities to solve everyday technical problems.
+---
 
-Some of the larger applications I've worked on live in private repositories, so the public projects here are only part of what I've built.
+## What I work on
 
-### Technologies I work with
+- **Backend:** Building APIs, application logic, database systems, and integrations.
+- **Web & Mobile:** Developing applications with Next.js, React, and React Native.
+- **Automation:** Writing Python scripts and Linux utilities to solve everyday problems.
+- **AI/ML:** Exploring machine learning through coursework, experiments, and projects. I've worked with decision trees, XGBoost, and neural networks using TensorFlow.
+
+## Tech stack
 
 **Languages**
 
-Python · JavaScript · TypeScript · Java
+`Python` `JavaScript` `TypeScript` `Java`
 
-**Backend**
+**Backend & Databases**
 
-Django · Node.js · REST APIs · Supabase
+`Django` `Node.js` `REST APIs` `PostgreSQL` `Supabase` `Firebase`
 
 **Frontend & Mobile**
 
-Next.js · React · React Native · Expo
-
-**Databases & Storage**
-
-PostgreSQL · Firebase · Backblaze B2
+`Next.js` `React` `React Native` `Expo`
 
 **AI/ML & Data Science**
 
-scikit-learn · TensorFlow · XGBoost · LightGBM · SHAP · NumPy · Pandas · Matplotlib · joblib
+`scikit-learn` `TensorFlow` `XGBoost` `LightGBM` `SHAP` `NumPy` `Pandas` `Matplotlib` `joblib`
 
 **Tools & Environment**
 
-Linux · Bash · Git · GitHub · Docker
+`Linux` `Bash` `Git` `GitHub` `Docker` `Backblaze B2`
 
-### Beyond coding
+---
+
+## A bit beyond code
 
 I enjoy learning by building things, experimenting with unfamiliar technologies, and occasionally going down rabbit holes just to understand how something works.
 
-### Find me elsewhere
+---
 
-- [LinkedIn](https://www.linkedin.com/in/moidereje)
-- [X / Twitter](https://x.com/rougebyt)
-- [Email](mailto:moibon.drj@gmail.com)
+## Find me elsewhere
+
+[LinkedIn](https://www.linkedin.com/in/moidereje) · [X](https://x.com/rougebyt) · [Email](mailto:moibon.drj@gmail.com)
