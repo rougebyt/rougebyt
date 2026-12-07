@@ -39,12 +39,6 @@ Some of my larger projects are in private repositories, so the public projects h
 
 ---
 
-## A bit beyond code
-
-I enjoy learning by building things, experimenting with unfamiliar technologies, and occasionally going down rabbit holes just to understand how something works.
-
----
-
 ## Find me elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/moidereje) · [X](https://x.com/rougebyt) · [Email](mailto:moibon.drj@gmail.com)
