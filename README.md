@@ -13,7 +13,7 @@ Some of my larger projects are in private repositories, so the public projects h
 - **Backend:** Building APIs, application logic, database systems, and integrations.
 - **Web & Mobile:** Developing applications with Next.js, React, and React Native.
 - **Automation:** Writing Python scripts and Linux utilities to solve everyday problems.
-- **AI/ML:** Exploring machine learning through coursework, experiments, and projects. I've worked with decision trees, XGBoost, and neural networks using TensorFlow.
+- **AI/ML:** Exploring machine learning through experiments, and projects. I've worked with decision trees, XGBoost, and neural networks using TensorFlow.
 
 ## Tech stack
 
